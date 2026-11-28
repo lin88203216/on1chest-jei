@@ -1,0 +1,7 @@
+accessWidener v2 named
+
+# The storage terminal exposes no getter for its GUI origin, and slot coordinates in the menu are
+# relative to it. Widening these two fields is the least invasive way to convert a cursor position
+# into the terminal's slot grid.
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen leftPos I
+accessible field net/minecraft/client/gui/screens/inventory/AbstractContainerScreen topPos I

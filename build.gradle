@@ -1,0 +1,45 @@
+plugins {
+    id 'fabric-loom' version '[1.8.10,1.9)'
+}
+
+repositories {
+    // Faster mirror for Maven Central artifacts while building on a phone.
+    maven { url = 'https://maven.aliyun.com/repository/public' }
+    mavenCentral()
+}
+
+loom {
+    accessWidenerPath = file("src/main/resources/on1chest_jei.accesswidener")
+}
+
+base {
+    archivesName = "on1chest-jei-${minecraft_version}"
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${fabric_loader_version}"
+
+    // Local jars so the build does not depend on third-party mavens.
+    modCompileOnly files("libs/on1chest-1.1.1+1.20.1.jar")
+    modCompileOnly files("libs/jei-1.20.1-fabric-15.59.0.210.jar")
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+processResources {
+    def expandProps = [
+            "version": version,
+            "mod_id": "on1chest_jei",
+            "minecraft_version": minecraft_version,
+            "fabric_loader_version": fabric_loader_version
+    ]
+    filesMatching(['fabric.mod.json']) {
+        expand expandProps
+    }
+    inputs.properties(expandProps)
+}

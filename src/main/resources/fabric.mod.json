@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "on1chest_jei",
+  "version": "${version}",
+  "name": "Only Need One Chest: JEI+",
+  "description": "Adds JEI recipe transfer (the + button) to the Only Need One Chest storage processor, filling the crafting grid straight from the connected storage network.",
+  "authors": [
+    "lin88203216"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "accessWidener": "on1chest_jei.accesswidener",
+  "entrypoints": {
+    "jei_mod_plugin": [
+      "com.lin88203216.on1chestjei.On1ChestJeiPlugin"
+    ]
+  },
+  "depends": {
+    "java": ">=17",
+    "minecraft": "~1.20.1",
+    "fabricloader": ">=0.14.21",
+    "on1chest": ">=1.1.1",
+    "jei": ">=15.0.0"
+  }
+}
