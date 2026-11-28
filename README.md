@@ -1,5 +1,7 @@
 # Only Need One Chest: JEI+
 
+<img src="icon.png" width="128" alt="mod icon">
+
 A small JEI plugin that adds recipe transfer — the **+** button — to
 [Only Need One Chest](https://github.com/iMoonDay/OnlyNeedOneChest)'s storage processor, and
 teaches JEI what item sits under the cursor in its storage terminals.

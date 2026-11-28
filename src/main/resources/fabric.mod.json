@@ -8,6 +8,7 @@
     "lin88203216"
   ],
   "license": "MIT",
+  "icon": "assets/on1chest_jei/icon.png",
   "environment": "*",
   "accessWidener": "on1chest_jei.accesswidener",
   "entrypoints": {

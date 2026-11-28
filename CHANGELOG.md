@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2025-11-28
+
+- Added a project icon (storage block with the JEI badge), matching the visual style of Only Need One
+  Chest. No code changes.
+
 ## 1.0.0 — 2025-11-28
 
 First public release.
