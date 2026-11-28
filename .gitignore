@@ -5,3 +5,7 @@ run/
 .idea/
 libs/*.jar
 !libs/.gitkeep
+
+# local scratch
+.tmp-*
+icon[0-9].png
